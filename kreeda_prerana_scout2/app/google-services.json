@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "63831630230",
+    "project_id": "kreeda-prerana-scout-c6288",
+    "storage_bucket": "kreeda-prerana-scout-c6288.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:63831630230:android:34d95541e2f1a608917db7",
+        "android_client_info": {
+          "package_name": "com.example.kreeda_prerana_scout"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAOOKQfbYHqUxow7Fn0gojCfxHthP9gRvY"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
